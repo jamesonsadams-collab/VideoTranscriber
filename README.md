@@ -6,8 +6,12 @@ generated locally with [faster-whisper](https://github.com/SYSTRAN/faster-whispe
 
 ## Using the app
 
-1. Download `VideoTranscriber.exe` (Windows) or `VideoTranscriber.app` (macOS) from the
-   latest build.
+1. Download the right build from the [latest release](https://github.com/jamesonsadams-collab/VideoTranscriber/releases/latest):
+   - Windows: `VideoTranscriber-windows` (contains `VideoTranscriber.exe`)
+   - Mac with Apple Silicon (M1/M2/M3/M4): `VideoTranscriber-mac-arm64.zip`
+   - Mac with an Intel chip: `VideoTranscriber-mac-intel.zip`
+
+   Not sure which Mac you have? Apple menu > About This Mac — it lists the chip.
 2. Open it. On first use it needs internet once to download the selected model
    (tiny/base/small/medium); after that it works fully offline.
 3. Drag a folder containing videos (`.mp4`, `.mov`, `.m4v`, `.mkv`, `.avi`, `.webm`)
@@ -16,7 +20,9 @@ generated locally with [faster-whisper](https://github.com/SYSTRAN/faster-whispe
    mirroring the original folder structure, one `.txt` per video.
 
 macOS note: since the app isn't notarized/signed, Gatekeeper will block it on first
-open. Right-click the app > Open, then confirm, once.
+open. Right-click the app > Open, then confirm, once. If you pick the wrong chip
+variant, macOS will refuse to open it at all with "not supported on this Mac" —
+grab the other zip instead.
 
 ## Development
 
